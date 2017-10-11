@@ -1,3 +1,1 @@
-Welcome to the CupOfJava wiki!
-# Members:
-## - Sajjad Haider
+### Welcome to the CupOfJava Wiki!
