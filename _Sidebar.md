@@ -3,7 +3,7 @@
   * Mockups
     * Storyboard
   * User Stories
-  * Requirements
+  * [Requirements](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Requirement-Specification)
     * Habits
     * Habit Events
     * Profile
