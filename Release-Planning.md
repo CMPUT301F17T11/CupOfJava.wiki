@@ -1,5 +1,3 @@
-# Release planning
-
 The use cases of this app will be implemented in 2 phases. The first phase is the Project Part 4 releases, and the second and final phase will be Project Part 5 release.
 
 ## Use cases to be implemented for Project Part 4
