@@ -26,6 +26,18 @@
 
 ![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/HabitEventMockup.png)
 
+## Follow Mockup
+
+![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/FollowMockup.png)
+
+## Follow Requests Mockup
+
+![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/FollowRequestsMockup.png)
+
+## Followers Mockup
+
+![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/FollowersMockup.png)
+
 ## Location Map Mockup
 
 ![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/LocationMockup.png)
