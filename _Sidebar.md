@@ -6,7 +6,7 @@
   * [Requirements](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Requirement-Specification)
     * [Habits](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habits)
     * [Habit Events](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-Event)
-    * Profile
+    * [Profile](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Profile)
     * Habit History
     * Habit Following and Sharing
     * GeoLocation and Maps
