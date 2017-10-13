@@ -10,3 +10,16 @@
 |  | 2. User selects add habit event button |
 |  | 3. User is prompted to enter an optional comment and photograph |
 |  | 4. Habit event is added to habit history |
+
+| US 02.04.01  |  |
+| --- | --- |
+| Use Case Name | EditHabitEvent |
+| Participating actors | User |
+| Goal | Edit comment or photograph of habit event or delete habit event |
+| Trigger	 | User selects habit event from habit history |
+| Precondition | User is logged in  |
+| Postcondition | Habit event is deleted or its details are edited |
+| Basic Flow | 1. User selects habit history tab |
+|  | 2. User selects habit event |
+|  | 3. User edits or deletes habit event |
+|  | 4. App updates habit event information or deletes habit event based on the users previous choice |
