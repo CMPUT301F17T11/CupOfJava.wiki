@@ -38,7 +38,7 @@
 |  | 3. User presses done |
 |  | 4. App updates habit information |
 
-| US 01.04.01  |  |
+| US 01.05.01  |  |
 | --- | --- |
 | Use Case Name | DeleteHabit |
 | Participating actors | User |
