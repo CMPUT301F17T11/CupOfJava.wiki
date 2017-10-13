@@ -1,4 +1,4 @@
-| US 07.01.01  |  |
+| UC 07.01.01  |  |
 | --- | --- |
 | Use Case Name | OfflineHabitEvent |
 | Participating actors | User |
