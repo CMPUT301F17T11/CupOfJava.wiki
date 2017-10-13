@@ -1,4 +1,4 @@
-| US 06.01.01 |  |
+| UC 06.01.01 |  |
 | --- | --- |
 | Use Case Name | AddHabitLocation |
 | Participating actors | User |
