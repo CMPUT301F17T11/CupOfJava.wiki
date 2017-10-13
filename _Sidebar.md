@@ -8,7 +8,7 @@
     * [Habit Events](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-Event)
     * [Profile](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Profile)
     * [Habit History](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-History)
-    * Habit Following and Sharing
+    * [Habit Following and Sharing](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-Following-and-Sharing)
     * GeoLocation and Maps
     * Offline
    * [Release Plan](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Planning)
