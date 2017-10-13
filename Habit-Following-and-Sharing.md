@@ -10,3 +10,7 @@
 |  | 2. User selects habit to share |
 |  | 3. User follows other users |
 |  | 4. App displays habits of other users in news feed |
+| Exceptions | |
+| Related artifacts| US 05.01.01, US 05.02.01, US 05.03.01 |
+
+The above use case will be broken down into simpler use cases later.
