@@ -13,6 +13,7 @@
     * [Habit Following and Sharing](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-Following-and-Sharing)
     * [GeoLocation and Maps](https://github.com/CMPUT301F17T11/CupOfJava/wiki/GeoLocation-and-Maps)
     * [Offline](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Offline)
+    * ["Wow" Factor](https://github.com/CMPUT301F17T11/CupOfJava/wiki/%22Wow%22-factor)
    * [Release Planning](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Planning)
    * [Use of Tools](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Use-of-tools)
    * [Glossary](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Glossary)
