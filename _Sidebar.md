@@ -4,7 +4,7 @@
 * Project Part 2
   * [Mockups](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Mockups)
     * [Storyboard](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Storyboard)
-  * [User Stories](https://github.com/CMPUT301F17T11/CupOfJava/wiki/User-Stories)
+  * [User Stories from description](https://github.com/CMPUT301F17T11/CupOfJava/wiki/User-Stories-from-description)
   * [Requirements](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Requirement-Specification)
     * [Habits](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habits)
     * [Habit Events](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-Event)
