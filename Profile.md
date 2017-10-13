@@ -1,4 +1,4 @@
-| US 03.01.01  |  |
+| UC 03.01.01  |  |
 | --- | --- |
 | Use Case Name | CreateUserProfile |
 | Participating actors | User |
