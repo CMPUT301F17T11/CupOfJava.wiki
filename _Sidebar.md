@@ -11,7 +11,7 @@
     * Habit Following and Sharing
     * GeoLocation and Maps
     * Offline
-   * Release Plan
+   * [Release Plan](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Planning)
    * [Glossary](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Glossary)
 
                
