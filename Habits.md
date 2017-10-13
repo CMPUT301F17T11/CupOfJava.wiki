@@ -25,7 +25,7 @@
 | Exceptions | |
 | Related artifacts| US 01.03.01, US 01.07.01, US 01.08.01 |
 
-| UC 01.02.01  |  |
+| UC 01.03.01  |  |
 | --- | --- |
 | Use Case Name | EditHabit |
 | Participating actors | User |
@@ -40,7 +40,7 @@
 | Exceptions |  habit title to be no more than 20 characters and habit reason to be no more than 30 characters |
 | Related artifacts| US 01.04.01, US 01.06.01 |
 
-| UC 01.03.01  |  |
+| UC 01.04.01  |  |
 | --- | --- |
 | Use Case Name | DeleteHabit |
 | Participating actors | User |
@@ -54,7 +54,7 @@
 | Exceptions | |
 | Related artifacts| US 01.05.01 |
 
-| UC 01.04.01  |  |
+| UC 01.05.01  |  |
 | --- | --- |
 | Use Case Name | ViewTodaysHabits |
 | Participating actors | User |
@@ -67,7 +67,7 @@
 | Exceptions | |
 | Related artifacts| US 01.07.01 |
 
-| UC 01.05.01  |  |
+| UC 01.06.01  |  |
 | --- | --- |
 | Use Case Name | ViewHabitProgressByType |
 | Participating actors | User |
