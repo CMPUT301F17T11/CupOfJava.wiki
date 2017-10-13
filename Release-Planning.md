@@ -6,6 +6,8 @@ To keep track of our progress and have a systematic way of collaborating in this
 
 Please see our [Tool Usage](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Use-of-tools) wiki page for more details about how we are making use of the tools above.
 
+Below are the goals for the 2 projects. A few things may be moved around/added/modified as we progress with the project, and the [issue/milestones](https://github.com/CMPUT301F17T11/CupOfJava/issues) page and [our waffle.io page](https://waffle.io/CMPUT301F17T11/CupOfJava) will be updated accordingly.
+
 ## Use cases to be implemented for Project Part 4
 We aim to implement the ["Habits"](https://github.com/CMPUT301F17T11/CupOfJava/milestone/3), ["Habit Events"](https://github.com/CMPUT301F17T11/CupOfJava/milestone/4) and ["Profile" and "Habit History"](https://github.com/CMPUT301F17T11/CupOfJava/milestone/5) for this project. The features are grouped together in different milestones, each with their own deadlines.
 
