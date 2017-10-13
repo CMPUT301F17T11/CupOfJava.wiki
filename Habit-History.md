@@ -1,4 +1,4 @@
-| US 04.01.01  |  |
+| UC 04.01.01  |  |
 | --- | --- |
 | Use Case Name | HabitHistory |
 | Participating actors | User |
