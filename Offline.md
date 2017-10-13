@@ -11,3 +11,5 @@
 |  | 3. User selects habit event |
 |  | 4. User connects to internet |
 |  | 5. App synchronizes habit event changes |
+| Exceptions | |
+| Related artifacts| US 07.01.01 |
