@@ -1,4 +1,4 @@
-| US 02.01.01  |  |
+| UC 02.01.01  |  |
 | --- | --- |
 | Use Case Name | AddHabitEvent |
 | Participating actors | User |
@@ -11,7 +11,7 @@
 |  | 3. User is prompted to enter an optional comment and photograph |
 |  | 4. Habit event is added to habit history |
 
-| US 02.04.01  |  |
+| UC 02.04.01  |  |
 | --- | --- |
 | Use Case Name | EditHabitEvent |
 | Participating actors | User |
