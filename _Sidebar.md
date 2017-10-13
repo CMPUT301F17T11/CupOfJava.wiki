@@ -12,6 +12,6 @@
     * GeoLocation and Maps
     * Offline
    * Release Plan
-   * Glossary
+   * [Glossary](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Glossary)
 
                
