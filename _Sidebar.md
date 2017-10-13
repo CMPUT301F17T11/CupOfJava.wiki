@@ -4,7 +4,7 @@
     * Storyboard
   * User Stories
   * [Requirements](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Requirement-Specification)
-    * Habits
+    * [Habits](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habits)
     * Habit Events
     * Profile
     * Habit History
