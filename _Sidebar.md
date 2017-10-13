@@ -13,7 +13,7 @@
     * [Habit Following and Sharing](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Habit-Following-and-Sharing)
     * [GeoLocation and Maps](https://github.com/CMPUT301F17T11/CupOfJava/wiki/GeoLocation-and-Maps)
     * [Offline](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Offline)
-   * [Release Plan](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Planning)
+   * [Release Planning](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Planning)
    * [Glossary](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Glossary)
 
                
