@@ -1,4 +1,4 @@
-| US 05.01.01  |  |
+| UC 05.01.01  |  |
 | --- | --- |
 | Use Case Name | HabitSharing |
 | Participating actors | User |
