@@ -3,7 +3,7 @@
 
 | Term  | Definition | Source |
 | :-------------: | ------------- | :-----------: |
-| GeoLocation | Geographical location (where something is located on the map). Will be defined by latitude and longitude and optionally with by a more identifiable place such as city or residence | [PCMag](https://www.pcmag.com/encyclopedia/term/63271/geolocation) |
+| GeoLocation | Geographical location (where something is located on the map). Will be defined by latitude and longitude and optionally by a more identifiable place such as an address of a residence | [PCMag](https://www.pcmag.com/encyclopedia/term/63271/geolocation) |
 | Habit | A settled or regular tendency or practice, especially one that is hard to give up. |
 | Map | A visual representation of a geographical area. It can be used to choose start location and end locations or it can be used by a driver to see requests. |
 | User  | A person who uses or operates something, especially a computer or other machine.  |
