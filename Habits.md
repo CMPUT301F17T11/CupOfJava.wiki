@@ -1,4 +1,4 @@
-| US 01.01.01  |  |
+| UC 01.01.01  |  |
 | --- | --- |
 | Use Case Name | AddHabit |
 | Participating actors | User |
@@ -14,7 +14,7 @@
 
 
 
-| US 01.03.01  |  |
+| UC 01.03.01  |  |
 | --- | --- |
 | Use Case Name | ViewHabit |
 | Participating actors | User |
@@ -25,7 +25,7 @@
 | Basic Flow | 1. User selects habit whose information they want displayed |
 |  | 2. App displays habit information |
 
-| US 01.04.01  |  |
+| UC 01.04.01  |  |
 | --- | --- |
 | Use Case Name | EditHabit |
 | Participating actors | User |
@@ -38,7 +38,7 @@
 |  | 3. User presses done |
 |  | 4. App updates habit information |
 
-| US 01.05.01  |  |
+| UC 01.05.01  |  |
 | --- | --- |
 | Use Case Name | DeleteHabit |
 | Participating actors | User |
