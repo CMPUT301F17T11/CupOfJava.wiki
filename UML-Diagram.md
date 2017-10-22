@@ -1,1 +1,1 @@
- Insert diagram
+ ![](doc/UMLDiagram.png)
