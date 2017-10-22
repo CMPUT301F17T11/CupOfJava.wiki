@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/Storyboard.png)
+![](https://github.com/CMPUT301F17T11/CupOfJava/wiki/blob/master/images/Storyboard.png)
