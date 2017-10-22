@@ -1,1 +1,1 @@
-[[doc/Storyboard.png|alt=storyboard]]
+[[doc/Storyboard.png]]
