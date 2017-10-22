@@ -18,5 +18,5 @@
    * [Release Planning](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Planning)
    * [Use of Tools](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Use-of-tools)
    * [Glossary](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Glossary)
-
-               
+* Project Part 3
+  * UML Diagram
