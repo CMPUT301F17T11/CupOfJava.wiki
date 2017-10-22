@@ -1,1 +1,1 @@
-![](doc/Storyboard.png)
+[[doc/Storyboard.png|alt=storyboard]]
