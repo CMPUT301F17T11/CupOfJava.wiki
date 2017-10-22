@@ -1,43 +1,43 @@
 ## Register Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/RegisterMockup.png)
+![](doc/RegisterMockup.png)
 
 ## Login Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/LoginMockup.png)
+![](doc/LoginMockup.png)
 
 ## Habits View Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/HabitListViewMockup.png)
+![](doc/HabitListViewMockup.png)
 
 ## Add New Habit Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/AddNewHabitMockup.png)
+![](doc/AddNewHabitMockup.png)
 
 ## Edit Habit Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/EditHabitMockup.png)
+![](doc/EditHabitMockup.png)
 
 ## New Habit Event Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/NewHabitEventMockup.png)
+![](doc/NewHabitEventMockup.png)
 
 ## Habit Event Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/HabitEventMockup.png)
+![](doc/HabitEventMockup.png)
 
 ## Follow Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/FollowMockup.png)
+![](doc/FollowMockup.png)
 
 ## Follow Requests Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/FollowRequestsMockup.png)
+![](doc/FollowRequestsMockup.png)
 
 ## Followers Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/FollowersMockup.png)
+![](doc/FollowersMockup.png)
 
 ## Location Map Mockup
 
-![](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/images/LocationMockup.png)
+![](doc/LocationMockup.png)
