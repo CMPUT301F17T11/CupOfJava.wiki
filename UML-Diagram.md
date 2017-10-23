@@ -10,7 +10,6 @@ Model
 
 Frame
 
- ![](frameUML.png)
-
+ ![](doc/frameUML.png)
  
 
