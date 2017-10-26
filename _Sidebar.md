@@ -20,3 +20,6 @@
    * [Glossary](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Glossary)
 * Project Part 3
   * [UML Diagram](https://github.com/CMPUT301F17T11/CupOfJava/wiki/UML-Diagram)
+  * [TA Feedback 1](https://github.com/CMPUT301F17T11/CupOfJava/issues/37)
+  * [TA Feedback 2](https://github.com/CMPUT301F17T11/CupOfJava/issues/38)
+  * [TA Feedback 3](https://github.com/CMPUT301F17T11/CupOfJava/issues/39)
