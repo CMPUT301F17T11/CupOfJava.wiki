@@ -1,4 +1,4 @@
-### Table of Terms Used In The Application Domain
+# Table of Terms Used In The Application Domain
 
 
 | Term  | Definition | 
@@ -10,4 +10,19 @@
 | User Name or username  |  Unique name that identifies each user |
 | Log In or login | Gain access into user information through entering credentials. |
 
-### [Licence](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/LICENSE)
+# 3rd Party Code
+
+JEST is used to integrate our application with ElasticSearch.
+
+***
+
+### [JEST](https://github.com/searchbox-io/Jest/tree/es_1.0)
+Copyright 2013 www.searchly.com
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this work except in compliance with the License. You may obtain a copy of the License in the LICENSE file, or at:
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+
+# [Project Licence](https://github.com/CMPUT301F17T11/CupOfJava/blob/master/LICENSE)
