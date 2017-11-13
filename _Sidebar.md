@@ -25,3 +25,4 @@
   * [TA Feedback 3](https://github.com/CMPUT301F17T11/CupOfJava/issues/39)
 * Project Part 4
   * [UML Diagram](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Project-Part-4-UML-Diagram)
+  * Release Notes
