@@ -2,6 +2,7 @@
   * [October 11, 2017](https://github.com/CMPUT301F17T11/CupOfJava/wiki/October-11,-2017)
   * [October 12, 2017](https://github.com/CMPUT301F17T11/CupOfJava/wiki/October-12,-2017)
   * [October 19, 2017](https://github.com/CMPUT301F17T11/CupOfJava/wiki/October-19,-2017)
+  * [November 15, 2017](https://github.com/CMPUT301F17T11/CupOfJava/wiki/November-15,-2017)
 * Project Part 2
   * [Mockups](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Mockups)
     * [Storyboard](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Storyboard)
