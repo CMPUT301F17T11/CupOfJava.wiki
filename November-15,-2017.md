@@ -9,8 +9,8 @@ Meeting Minutes:
 * Timeline is reverse chronological order of habit events
 * Filter habits by type and comment will be dropdown menu 
 * Friends page will contain Following, Follower, Follow request in tabbed view
-* My profile page will contain user's name and Today's habits and All habits as tabbed view (Friend user pages will have same format)
+* My profile page will contain username and Today's habits and All habits as tabbed view (Friend user pages will have the same format)
 * WOW factor (2 options): 
-    * If a user within 5km of you completes a habit event, you are notified of it with a pop-up notification, if they
+    * If a user within 5km of you completes a habit event, you are notified of it with a notification, if they
       are your friend.
     * When you complete a habit event, you can recommend (or not recommend) it to others.
