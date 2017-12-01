@@ -1,6 +1,6 @@
 ### Nearby Habit Event Alerts
 
-The Wow Factor we agreed to implement is to have a pop up that alerts the user when user_2 that the user is following performs a habit within a 5 KM radius, regardless of where the user actually is.
+The Wow Factor we agreed to and were approved to implement is to have a pop up that alerts the user when user_2 that the user is following performs a habit within a 5 KM radius, regardless of where the user actually is in the app.
 
 
 
@@ -17,3 +17,6 @@ The Wow Factor we agreed to implement is to have a pop up that alerts the user w
 |  | 3. User gets notified about the event |
 | Exceptions | |
 | Related artifacts| "Wow" Factor |
+
+### A beautiful, easy to use UI
+Another WOW factor we agreed to and were approved to implement is a beautiful, easy to use UI that looks and feels much better than what is required. It is a factor that will make users want to use the app every day.
