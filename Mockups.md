@@ -12,7 +12,7 @@
 ![](doc/Newhabit.jpg)
 
 ## Edit Habit Mockup
-![](doc/Edithabit.jpg)
+![](doc/EditHabit.jpg)
 
 ## All habit view Mockup
 ![](doc/Allhabit.jpg)
