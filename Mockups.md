@@ -14,13 +14,17 @@
 ## Edit Habit Mockup
 ![](doc/Edithabit.jpg)
 
+## All habit view Mockup
+![](doc/Allhabit.jpg)
 
 ## New Habit Event Mockup
 ![](doc/Newhabitevent.jpg)
 
+## Edit Habit Event Mockup
+![](doc/Edithabitevent.jpg)
 
 ## Habit Event Timeline Mockup
-
+![](doc/Habiteventtimeline.jpg)
 
 
 ## Following Mockup
@@ -29,5 +33,7 @@
 
 ## Add button Mockup
 ![](doc/Addbutton.jpg)
+
+
 
 
