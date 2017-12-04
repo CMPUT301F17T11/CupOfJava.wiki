@@ -1,8 +1,8 @@
 ## Register/Login Mockup
+![](doc/Login.jpg)
 
-
-## Habits View Mockup
-
+## Today View Mockup
+![](doc/Today.jpg)
 
 
 ## Add New Habit Mockup
