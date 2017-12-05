@@ -1,26 +1,26 @@
 # Base Code:
-•	Base code is written by the team.
-•	Copyright 2017 Kenny Wong
-•	Licensed under the Apache License, Version 2.0
-•	Constraint Layout v1.0.2 : Constraint Layout was used in many activities and fragments in the app to create large and complex layouts with no nested view groups.
-•	Google Play Services Maps v9.8.0: This library was used to utilize the Google Maps Android API classes for the map activity in the app.
-•	UML Class Diagram: overall structure for the application, including all model classes, control classes and views
-•	Requirements Specification: describes, using detailed textual use cases.
+* Base code is written by the team.
+* Copyright 2017 Kenny Wong
+* Licensed under the Apache License, Version 2.0
+* Constraint Layout v1.0.2 : Constraint Layout was used in many activities and fragments in the app to create large and complex layouts with no nested view groups.
+* Google Play Services Maps v9.8.0: This library was used to utilize the Google Maps Android API classes for the map activity in the app.
+* UML Class Diagram: overall structure for the application, including all model classes, control classes and views
+* Requirements Specification: describes, using detailed textual use cases.
 
 
 # Main Activity:
-•	Use of Fragments referenced below.
+* Use of Fragments referenced below.
 
 # Geographical Location functionality:
-•	Usage of Google Maps API is referenced from [here](https://www.youtube.com/watch?v=NHXa96-r8TY)
-•	Locating current position is referenced from above resource
-•	Google Maps Tutorial here: https://www.youtube.com/watch?v=NHXa96-r8TY
+* Usage of Google Maps API is referenced from [here](https://www.youtube.com/watch?v=NHXa96-r8TY)
+* Locating current position is referenced from above resource
+* Google Maps Tutorial here: https://www.youtube.com/watch?v=NHXa96-r8TY
 
 
 # Fragments
-•	Instruction from https://www.youtube.com/watch?v=FF-e6CnBwYY
-•	Instruction from https://www.youtube.com/watch?v=mcF28h9WiGQ
-•	Tabbed Activities from https://www.youtube.com/watch?v=00LLd7qr9sA&t=175s	
+* Instruction from https://www.youtube.com/watch?v=FF-e6CnBwYY
+* Instruction from https://www.youtube.com/watch?v=mcF28h9WiGQ
+* Tabbed Activities from https://www.youtube.com/watch?v=00LLd7qr9sA&t=175s	
 
 
 # Bottom Navigation
@@ -44,7 +44,8 @@
 * Instruction from https://www.youtube.com/watch?v=Ow_R494anqE&t=23s
 
 # Elastic Search
-•	No changes made to the elastic search libraries
-Cameras:
-•	Requirements Specification: describes, using detailed textual use cases, the tasks for using the application.
+* No changes made to the elastic search libraries
+
+# Cameras:
+* Requirements Specification: describes, using detailed textual use cases, the tasks for using the application.
 
