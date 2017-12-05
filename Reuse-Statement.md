@@ -51,3 +51,4 @@
 
 # Reuse Statement Format
 * Reused from every teams Reuse statements + our own assets.
+* Team 04 Reuse Format and Statements were identical.
