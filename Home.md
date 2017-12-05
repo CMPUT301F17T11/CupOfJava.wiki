@@ -4,6 +4,8 @@ This wiki contains all the information related to the habit tracking app we are 
 
 Use the side panel to navigate to your topic of interest.
 
+![Neo](https://preview.ibb.co/muGjQG/Screen_Shot_2017_11_28_at_1_55_13_PM.png)
+
 
 # CMPUT 301 Project Repo (Fall 2017)
 
