@@ -1,7 +1,7 @@
 # Base Code:
 * Base code is written by the team.
 * Copyright 2017 Kenny Wong
-* Licensed under the Apache License, Version 2.0
+* Licensed under the MIT Licence.
 * Constraint Layout v1.0.2 : Constraint Layout was used in many activities and fragments in the app to create large and complex layouts with no nested view groups.
 * Google Play Services Maps v9.8.0: This library was used to utilize the Google Maps Android API classes for the map activity in the app.
 * UML Class Diagram: overall structure for the application, including all model classes, control classes and views
