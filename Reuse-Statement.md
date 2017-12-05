@@ -49,3 +49,5 @@
 # Cameras:
 * Requirements Specification: describes, using detailed textual use cases, the tasks for using the application.
 
+# Reuse Statement Format
+* Reused from every teams Reuse statements + our own assets.
