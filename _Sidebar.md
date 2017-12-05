@@ -29,6 +29,6 @@
   * [UML Diagram](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Final-UML-Diagram)
   * [Promotional Video](https://www.youtube.com/watch?v=wxv3F_9wHS4)
   * [Reuse Statement](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Reuse-Statement)
-  * [Updated Use Cases and Future Work](https://github.com/CMPUT301F17T11/CupOfJava/wiki/-Statement)
+  * [Updated Use Cases and Future Work](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Release-Notes)
 
 
