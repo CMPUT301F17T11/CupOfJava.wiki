@@ -17,3 +17,5 @@ This Wiki page gives a summary of what has been done for this project, and what 
 * Nearby Alerts: UC 08.01.01
 * Offline use: UC 07.01.01
 * View locations of the ones you are following: UC 06.03.01
+* The project needs some major refactoring for better OO design
+* Some of the pending work are tagged as "FUTURE" in issues page.
