@@ -28,3 +28,7 @@
 * Project Part 5
   * [UML Diagram](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Project-Part-4-UML-Diagram)
   * Release Notes
+  * [Promotional Video](https://www.youtube.com/watch?v=wxv3F_9wHS4)
+  * [Reuse Statement](https://github.com/CMPUT301F17T11/CupOfJava/wiki/Reuse-Statement)
+
+
